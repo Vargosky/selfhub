@@ -1,0 +1,17 @@
+﻿{
+    "version":  1,
+    "mode":  "demo",
+    "ref":  "origin/main",
+    "commit":  "fbc3986a4d389ac85fca3bd5bd587ae657d689db",
+    "cipher":  "aes-256-cbc-pbkdf2",
+    "artifact":  "d20e7dcff236bc880420909acf427369dd3785e1e94ac5588963bcc523e9b1ed.bin",
+    "sha256":  "d20e7dcff236bc880420909acf427369dd3785e1e94ac5588963bcc523e9b1ed",
+    "size_bytes":  66720,
+    "mirrors":  [
+                    {
+                        "provider":  "google-drive",
+                        "file_id":  "PEGA_AQUI_EL_FILE_ID_DE_DRIVE",
+                        "access":  "public-read"
+                    }
+                ]
+}
